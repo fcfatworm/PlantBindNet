@@ -1,0 +1,23 @@
+{
+  "model": "PlantBindNetV5",
+  "architecture": "MLP (TF features) + CNN (motif) + MultiHeadAttention",
+  "input": "147 pre-computed TF features + Motif DNA (max 25bp)",
+  "output": "Binding probability + PWM prediction",
+  "dataset": {
+    "total_records": 1554,
+    "unique_motifs": 1554,
+    "train_size": 1087,
+    "val_size": 233,
+    "test_size": 234
+  },
+  "hyperparameters": {
+    "feat_hidden": 256,
+    "dna_hidden": 64,
+    "dropout": 0.3,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "neg_ratio": 3,
+    "max_epochs": 60,
+    "n_features": 147
+  }
+}
